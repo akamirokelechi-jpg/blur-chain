@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BlueChain Dashboard</title>
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">BlueChain</h2>
+
+        <div class="nav-item dropdown">
+            <button class="drop-btn">Menu ☰</button>
+            <div class="dropdown-content">
+                <a href="about.html">About</a>
+                <a href="withdraw.html">Withdraw</a>
+                <a href="contact.html">Contact</a>
+            </div>
+        </div>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1 class="welcome">Welcome to your Crypto Portfolio</h1>
+
+        <!-- Balance Section -->
+        <section class="balance-section">
+            <div class="balance-card">
+                <h3>Total Profit</h3>
+                <p class="balance-amount">$100,000</p>
+                <span class="growth">+12.4% This Month</span>
+            </div>
+
+            <div class="profile-card">
+                <img src="./asset/download__8_-removebg-preview.png" alt="Profile Image" width="80" height="80">
+                <p>Investor Level: Pro</p>
+            </div>
+        </section>
+
+        <!-- Crypto Prices -->
+        <section class="crypto-section">
+
+            <div class="crypto-card">
+                <img src="./asset/btc-removebg-preview.png" alt="Bitcoin Logo" width="40" height="40">
+                <h4>Bitcoin (BTC)</h4>
+                <p>$65,240</p>
+            </div>
+
+            <div class="crypto-card">
+                <img src="./asset/ethereum-removebg-preview.png" alt="Ethereum Logo" width="40" height="40">
+                <h4>Ethereum (ETH)</h4>
+                <p>$3,420</p>
+            </div>
+
+            <div class="crypto-card">
+                <img src="./asset/solana-removebg-preview.png" alt="Solana Logo" width="40" height="40">
+                <h4>Solana (SOL)</h4>
+                <p>$142</p>
+            </div>
+
+            <div class="crypto-card">
+                <img src="./asset/bnb-removebg-preview.png" alt="BNB Logo" width="40" height="40">
+                <h4>BNB</h4>
+                <p>$410</p>
+            </div>
+
+            <div class="crypto-card">
+                <img src="./asset/ton-removebg-preview.png" alt="TON Logo" width="40" height="40">
+                <h4>Toncoin (TON)</h4>
+                <p>$6.20</p>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script>
+const btn = document.querySelector(".drop-btn");
+const dropdown = document.querySelector(".dropdown-content");
+
+btn.addEventListener("click", () => {
+    dropdown.classList.toggle("show");
+});
+</script>
+
+</body>
+</html>

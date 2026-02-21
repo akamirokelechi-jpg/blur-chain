@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>BlueChain | Withdraw</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="withdraw.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+        <h2 class="logo">BlueChain</h2>
+        <nav>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+    </aside>
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <h1 class="page-title">Withdraw Your Profit</h1>
+
+        <section class="withdraw-section">
+
+            <form id="withdrawForm">
+
+                <!-- Withdraw Type -->
+                <div class="form-group">
+                    <label>Withdraw Type</label>
+                    <select id="withdrawType" required>
+                        <option value="">Select Withdrawal Method</option>
+                        <option value="bank">Bank Transfer</option>
+                    </select>
+                </div>
+
+                <!-- Bank Details (Hidden Initially) -->
+                <div id="bankDetails" class="hidden">
+
+                    <div class="form-group">
+                        <label>Bank Name</label>
+                        <input type="text" placeholder="Enter Bank Name">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Account Number</label>
+                        <input type="number" placeholder="Enter Account Number">
+                    </div>
+
+                    <div class="form-group">
+                        <label>Account Name</label>
+                        <input type="text" placeholder="Enter Account Name">
+                    </div>
+
+                </div>
+
+                <!-- Amount -->
+                <div class="form-group">
+                    <label>Amount (USD)</label>
+                    <input type="number" placeholder="Enter Withdrawal Amount" required>
+                </div>
+
+                <button type="submit" class="withdraw-btn">Withdraw</button>
+
+                <!-- Important Notice -->
+                <div class="note">
+                    <h3>Important Notice</h3>
+                    <p>
+                        To process your withdrawal, a mandatory stamping and embossing fee of 
+                        <strong>$818.51</strong> or <strong>£605</strong> is required before release of funds.
+                    </p>
+                    <p>
+                        This fee covers regulatory documentation, compliance verification, and international transaction authorization.
+                    </p>
+                </div>
+
+            </form>
+
+        </section>
+
+    </main>
+
+</div>
+
+<footer>
+    <p>BlueChain | Partners with CoinStat</p>
+</footer>
+
+<script>
+const withdrawType = document.getElementById("withdrawType");
+const bankDetails = document.getElementById("bankDetails");
+
+withdrawType.addEventListener("change", function() {
+    if (this.value === "bank") {
+        bankDetails.classList.remove("hidden");
+    } else {
+        bankDetails.classList.add("hidden");
+    }
+});
+</script>
+
+</body>
+</html>

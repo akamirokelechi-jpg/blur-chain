@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0B1C2D;
+    color: white;
+    height: 100vh;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* LEFT SIDE */
+.left-side {
+    flex: 1;
+    background: linear-gradient(135deg, #0B1C2D, #112B45);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.left-side h1 {
+    font-size: 42px;
+    color: #3B82F6;
+    margin-bottom: 15px;
+}
+
+.left-side p {
+    font-size: 18px;
+    text-align: center;
+    max-width: 300px;
+    color: #ccc;
+}
+
+/* RIGHT SIDE */
+.right-side {
+    flex: 1;
+    background: #0F172A;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+form {
+    width: 350px;
+    background: #111827;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.5);
+}
+
+form h2 {
+    margin-bottom: 25px;
+    color: #3B82F6;
+    text-align: center;
+}
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+    color: #ccc;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #1F2937;
+    background: #0B1C2D;
+    color: white;
+    outline: none;
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: #3B82F6;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #3B82F6;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #2563EB;
+}
+
+.small-text {
+    margin-top: 15px;
+    font-size: 13px;
+    text-align: center;
+    color: #aaa;
+}
+
+.small-text span {
+    color: #3B82F6;
+    cursor: pointer;
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .left-side {
+        height: 40%;
+        padding: 20px;
+    }
+
+    .left-side h1 {
+        font-size: 28px;
+    }
+
+    .right-side {
+        height: 60%;
+    }
+
+    form {
+        width: 90%;
+    }
+}

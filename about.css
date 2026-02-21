@@ -1,0 +1,122 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #0B1C2D;
+    color: white;
+}
+
+.dashboard {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    background: #0F172A;
+    padding: 30px 20px;
+}
+
+.logo {
+    color: #3B82F6;
+    margin-bottom: 40px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar nav a {
+    text-decoration: none;
+    color: #ccc;
+    padding: 12px 0;
+    transition: 0.3s;
+}
+
+.sidebar nav a:hover {
+    color: #3B82F6;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 50px;
+}
+
+.page-title {
+    margin-bottom: 30px;
+    color: #3B82F6;
+    animation: fadeIn 1s ease;
+}
+
+.about-section {
+    background: #111827;
+    padding: 40px;
+    border-radius: 12px;
+    animation: slideUp 1s ease;
+}
+
+.about-section img {
+    border-radius: 10px;
+    margin-bottom: 30px;
+    object-fit: cover;
+}
+
+.about-text p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+    color: #ccc;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* ========================= */
+/* 📱 MOBILE RESPONSIVE */
+/* ========================= */
+
+@media (max-width: 900px) {
+
+    .dashboard {
+        flex-direction: column;
+    }
+
+    .sidebar {
+        width: 100%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .sidebar nav {
+        flex-direction: row;
+        gap: 20px;
+    }
+
+    .main-content {
+        padding: 20px;
+    }
+
+    .about-section {
+        padding: 20px;
+    }
+
+    .about-section img {
+        height: 180px;
+    }
+
+}
